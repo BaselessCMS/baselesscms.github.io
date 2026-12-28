@@ -9,7 +9,7 @@ organization: "Baseless CMS"
 language: "en_US"
 locale : "en_US"
 title: "Baseless CMS"
-description: "Custom website design and build. Free products to build your own."
+description: "Free Products for the Bludit CMS"
 author: "Baseless CMS"
 favicon: "favicon.png"
 timezone: "America/Los_Angeles"
@@ -20,7 +20,7 @@ permalink: pretty
 body_class: "default-page"
 page_type: "WebPage"
 page_sidebar: true
-footer_image: "bamboo.jpg"
+footer_image: ""
 
 # Collections
 collections:
@@ -122,7 +122,7 @@ projects_widget_limit: 5
 latest_widget_limit: 5
 
 # Footer content
-final_message: "CCDzine | No copyright. No synths!"
+final_message: "By CCDzine | No copyright."
 
 # Additional functionality
 plugins:
